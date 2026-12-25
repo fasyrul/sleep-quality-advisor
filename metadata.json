@@ -1,0 +1,6 @@
+{
+  "name": "  Sleep Quality Advisor ",
+  "description": "An interactive fuzzy-logic based sleep analyzer with an AI sleep coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
